@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>girlfail.online</title>
+  </head>
+  <body class="min-h-screen bg-slate-100 text-slate-900">
+    <header id="top" class="border-b border-slate-200 bg-white">
+      <nav class="mx-auto flex max-w-5xl items-center justify-between px-6 py-4">
+        <a href="/" class="text-lg font-bold lowercase tracking-widest text-yellow-600">girlfail.online</a>
+        <a href="/#code" class="text-sm text-slate-600 hover:text-yellow-600">code</a>
+        <a href="/#art" class="text-sm text-slate-600 hover:text-yellow-600">art</a>
+        <a href="/#games" class="text-sm text-slate-600 hover:text-yellow-600">games</a>
+        <a href="/#socials" class="text-sm text-slate-600 hover:text-yellow-600">socials</a>
+        <a href="/#about" class="text-sm text-slate-600 hover:text-yellow-600">about</a>
+      </nav>
+    </header>
+    <main class="mx-auto max-w-5xl px-6 py-16">
+      <section class="max-w-2xl">
+        <p class="text-6xl font-semibold uppercase tracking-widest text-white-600">
+          SeizeGuard
+        </p>
+        &nbsp;
+        <article class="scroll-smooth">
+          <nav aria-label="Table of contents" class="mb-2 flex gap-3 overflow-x-auto whitespace-nowrap">
+            <a href="#point-1" class="rounded-full bg-gray-100 px-4 py-2 text-sm border-dashed border-yellow-600 border-2 hover:bg-gray-200">what is seizeguard ?</a>
+            <a href="#point-2" class="rounded-full bg-gray-100 px-4 py-2 text-sm border-dashed border-yellow-600 border-2 hover:bg-gray-200">why did you write this ?</a>
+            <a href="#point-3" class="rounded-full bg-gray-100 px-4 py-2 text-sm border-dashed border-yellow-600 border-2 hover:bg-gray-200">will you continue to develop and improve SeizeGuard ?</a>
+          </nav>
+        </article>
+        <img src="src/assets/seizeguard_banner.png">
+        &nbsp;
+        <p id="point-1" class="text-xl font-semibold uppercase tracking-widest text-yellow-600">
+          > what is SeizeGuard ?
+        </p>
+        &nbsp;
+        <p class="text-sm font-semibold lowercase tracking-widest text-white-600">
+          seizeGuard is a discord bot that protects users from GIFs that may contain flashing images.
+        </p>
+        &nbsp;
+        <p class="text-sm font-semibold lowercase tracking-widest text-white-600">
+          the bot is written in python and will scan message attachments to see if they are a GIF and if they are it will check to see if they contain flashing images by using a linear RGB light heuristic to determine whether or not they contain dark-to-bright or bright-to-dark patterns.
+        </p>
+        &nbsp;
+        <img src="src/assets/seizeguard1.png">
+        &nbsp;
+        <p class="text-sm font-semibold lowercase tracking-widest text-white-600">
+          the bot will spoiler any suspected GIF with flashing images with a warning. this works for both embeds AND attached media. this is important as many moderation tools for images ONLY screen attached media ! this means that either way the bot will catch if a GIF is malicious or not.
+        </p>
+        &nbsp;
+        <p id="point-2" class="text-xl font-semibold uppercase tracking-widest text-yellow-600">
+          > why did you write this ?
+        </p>
+        &nbsp;
+        <p class="text-sm font-semibold lowercase tracking-widest text-white-600">
+          i wrote this bot as i experience photosensitivity-induced eye strain, migraines, and seizures. i also have friends who have epilepsy and other photosensitive conditions that i wanted to provide protection for in our discord servers.
+        </p>
+        &nbsp;
+        <p class="text-sm font-semibold lowercase tracking-widest text-white-600">
+          to my surprise there was absolutely no photosensitivity bots for discord ! and while discord itself has some reduced motion options it doesnt actually tell you whether or not a GIF contains flashing images... so yes you have to hover or click to see the GIF, but you might get exposed in doing so.
+        </p>
+        &nbsp;
+        <p id="point-3" class="text-xl font-semibold uppercase tracking-widest text-yellow-600">
+          > will you continue to develop and improve SeizeGuard ?
+        </p>
+        &nbsp;
+        <p class="text-sm font-semibold lowercase tracking-widest text-white-600">
+          i learnt a lot from SeizeGuard and will continue to develop SeizeGuard with my other accessibility tools.
+        </p>
+        &nbsp;
+        <p class="text-sm font-semibold lowercase tracking-widest text-white-600">
+          accessibility is a core component that we must not ignore in society and whilst many do ignore it i personally find great interest in creating accessibility aids and will continue to do so.
+        </p>
+        &nbsp;
+        <a href="#top" aria-label="Go to top" class="fixed bottom-6 right-6 rounded-full bg-white px-4 py-3 text-black shadow-lg hover:bg-yellow-600 focus:outline-none focus:ring-2 focus:ring-white">↑ top</a>
+      </section>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

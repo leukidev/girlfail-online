@@ -8,4 +8,8 @@ export default defineConfig({
     // Remove this `apply` property to enable devtools for build as well
     apply: 'serve',
   },
+  input: {
+    main: resolve(import.meta.dirname, 'index.html'),
+    seizeguard: resolve(import.meta.dirname, 'seizeguard.html')
+  },
 })
